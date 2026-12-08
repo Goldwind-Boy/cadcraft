@@ -1537,3 +1537,25 @@ menu	View	视图
 	Balloon	序号引线
 	Parts Table	明细栏
 	Datum	基准符号
+	Weld Symbol...	焊接标注...
+	Weld Symbol	焊接标注
+	Fillet Weld	角焊缝
+	Square Groove Weld	I形焊缝
+	V Groove Weld	V形焊缝
+	Single V Weld	单边V形焊缝
+	Bevel V Weld	带钝边V形焊缝
+	U Groove Weld	带钝边U形焊缝
+	Seal Weld	封底焊缝
+	Plug / Slot Weld	塞/槽焊缝
+	Spot Weld	点焊缝
+	Seam Weld	缝焊缝
+	Bevel Single V Weld	带钝边单边V形焊缝
+	J Groove Weld	带钝边J形焊缝
+	Edge Weld	端焊缝
+	Flanged Weld	卷边焊缝
+	Surfacing Weld	堆焊缝
+	Double V Weld (X)	双面V形焊缝（X形）
+	Double Single V Weld (K)	双面单边V形焊缝（K形）
+	Double Bevel V Weld	带钝边双面V形焊缝
+	Double Bevel Single V Weld	带钝边双面单边V形焊缝
+	Double U Weld	双面U形焊缝

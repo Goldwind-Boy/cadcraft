@@ -57,6 +57,7 @@ mod txt2mtxt;
 pub use txt2mtxt::Txt2MtxtOptions;
 mod utility;
 mod view;
+mod weld;
 
 pub mod curves;
 pub mod helpers;
@@ -223,6 +224,7 @@ pub fn command_specs() -> &'static [CommandSpec] {
         v.extend(table::specs());
         v.extend(tolerance::specs());
         v.extend(datum::specs());
+        v.extend(weld::specs());
         v.extend(txt2mtxt::specs());
         v.extend(constraints::specs());
         v.extend(lisp::specs());
