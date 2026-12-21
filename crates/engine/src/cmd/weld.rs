@@ -275,6 +275,8 @@ fn note_text(s: &Session, pos: Vec2, value: &str, h: f64) -> EntityKind {
         style: s.doc().map(|d| d.header.str("TEXTSTYLE", "Standard")).unwrap_or_else(|_| "Standard".into()),
         halign: HAlign::Left,
         valign: VAlign::Middle,
+        backwards: false,
+        upside_down: false,
     })
 }
 
@@ -444,7 +446,7 @@ fn draw_weld_at(
 
     // Leader with an arrowhead, from the weld point to the datum-line left end.
     let style = s.doc().map(|d| d.header.str("DIMSTYLE", "Standard")).unwrap_or_else(|_| "Standard".into());
-    let leader = Leader { vertices: vec![v3(attach), v3(p0)], arrow: true, spline: false, style };
+    let leader = Leader { vertices: vec![v3(attach), v3(p0)], arrow: true, spline: false, style, overrides: Default::default() };
     let leader_h = add(s, &space, "ByLayer", EntityKind::Leader(leader))?;
 
     // Solid datum line. A dashed second line marks the non-arrow (other) side; a combined symbol
@@ -547,6 +549,8 @@ fn draw_weld_at(
             style: s.doc().map(|d| d.header.str("TEXTSTYLE", "Standard")).unwrap_or_else(|_| "Standard".into()),
             halign: HAlign::Left,
             valign: VAlign::Middle,
+            backwards: false,
+            upside_down: false,
         });
         tail_h = Some(add(s, &space, "ByLayer", tail_kind)?);
     }

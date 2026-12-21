@@ -72,6 +72,8 @@ pub fn inject_defs(d: &mut cadcraft_doc::Drawing, b: &mut cadcraft_doc::Block, s
             style: style.to_string(),
             halign: HAlign::Left,
             valign: VAlign::Baseline,
+            backwards: false,
+            upside_down: false,
         };
         let def = Attrib {
             tag: f.tag.into(),

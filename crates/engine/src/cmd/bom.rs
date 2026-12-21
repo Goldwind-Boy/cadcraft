@@ -351,6 +351,8 @@ fn draw_balloon(s: &mut Session, no: u32, attach: Vec2, tip: Vec2, radius: f64, 
         style,
         halign: HAlign::Center,
         valign: VAlign::Middle,
+        backwards: false,
+        upside_down: false,
     });
     let text_h = add(s, &space, balloon_text_common(), text_kind)?;
 

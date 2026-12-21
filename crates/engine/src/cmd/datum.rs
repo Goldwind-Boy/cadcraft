@@ -133,6 +133,8 @@ fn draw_datum(s: &mut Session, letter: String, attach: Vec2, tip: Vec2, radius: 
         style,
         halign: HAlign::Center,
         valign: VAlign::Middle,
+        backwards: false,
+        upside_down: false,
     });
     let text_h = add(s, &space, text_common(), text_kind)?;
 
